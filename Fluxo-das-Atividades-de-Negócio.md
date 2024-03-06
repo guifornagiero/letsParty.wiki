@@ -2,8 +2,7 @@
 
 ## Pagamento
 
-![image](https://github.com/guifornagiero/letsParty/assets/117545584/8a13924f-d308-4594-923c-41fdec4ce20b)
-
+![Pagamento drawio](https://github.com/guifornagiero/letsParty/assets/117545584/5fcb0b93-d8ca-41e2-ac8c-b0dd715900c4)
 
 ## Avaliação
 
@@ -15,4 +14,4 @@
 
 ## Faturamento
 
-![image](https://github.com/guifornagiero/letsParty/assets/117545584/4a61e36c-e6ac-496d-94cd-6ad7da2e522b)
+![Faturamento drawio](https://github.com/guifornagiero/letsParty/assets/117545584/de22476e-9d33-4ca5-9626-7b4ecfd90d57)
