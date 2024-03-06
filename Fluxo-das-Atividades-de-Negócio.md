@@ -6,7 +6,7 @@
 
 ## Avaliação
 
-![Diagrama Avaliação](https://github.com/guifornagiero/letsParty/assets/89363771/09ae59f6-b0ec-4215-910c-a393449f1815)
+![Diagrama sem nome drawio](https://github.com/guifornagiero/letsParty/assets/89363771/f03950de-fad6-40f5-8567-be0da24e9403)
 
 ## Cancelamento
 
