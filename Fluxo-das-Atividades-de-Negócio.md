@@ -14,4 +14,4 @@
 
 ## Faturamento
 
-![image](https://github.com/guifornagiero/letsParty/assets/117545584/2a063dd8-35e3-4c92-bec6-b3ebfe6d3b76)
+![image](https://github.com/guifornagiero/letsParty/assets/117545584/23db790a-575c-47c1-aaf4-2057a490e7b8)
