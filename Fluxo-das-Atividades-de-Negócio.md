@@ -2,7 +2,8 @@
 
 ## Pagamento
 
-![image](https://github.com/guifornagiero/letsParty/assets/117545584/e6470ea1-f087-415a-95ef-33e64f1177b6)
+![image](https://github.com/guifornagiero/letsParty/assets/117545584/8a13924f-d308-4594-923c-41fdec4ce20b)
+
 
 ## Avaliação
 
