@@ -14,4 +14,4 @@
 
 ## Faturamento
 
-ToDo
+![image](https://github.com/guifornagiero/letsParty/assets/117545584/964d68cd-e701-4fa2-9c6a-09db10f0d41b)
