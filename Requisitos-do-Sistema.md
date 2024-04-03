@@ -1,7 +1,7 @@
 ## Requisitos Funcionais
 
 ### Cadastro de Usuário:
-**RF01:** O sistema deve exibir a tela de cadastro para o usuário, solicitando os campos de nome, sobrenome, data de nascimento, CPF, e-mail e senha.\n
+**RF01:** O sistema deve exibir a tela de cadastro para o usuário, solicitando os campos de nome, sobrenome, data de nascimento, CPF, e-mail e senha. <br>
 **RF02:** O sistema deve validar os dados de cadastro do usuário. Caso o usuário já esteja cadastrado, o sistema deve exibir uma mensagem informativa ao usuário.
 **RF03:** O sistema deve solicitar a permissão para utilizar a localização do celular do usuário.
 **RF04:** O sistema deve redirecionar o usuário para a tela de perfil, recomendando baladas próximas de sua localização atual.
