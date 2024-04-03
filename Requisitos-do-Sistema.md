@@ -71,3 +71,5 @@
 <br>**RNF08:** O sistema deve ser projetado para lidar com picos de tráfego durante vendas de ingressos para eventos populares, garantindo que o desempenho não seja degradado mesmo em momentos de alta demanda.
 
 # Stakeholders
+1. Clientes (que podem comprar os ingressos e utilizar dos serviços da balada)
+2. Host da balada (que cadastra os eventos)
