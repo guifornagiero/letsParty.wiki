@@ -1,4 +1,4 @@
-## Requisitos Funcionais
+# Requisitos Funcionais
 
 ### Cadastro de Usuário:
 **RF01:** O sistema deve exibir a tela de cadastro para o usuário, solicitando os campos de nome, sobrenome, data de nascimento, CPF, e-mail e senha.
