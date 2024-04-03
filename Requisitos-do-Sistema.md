@@ -2,7 +2,7 @@
 
 ### Cadastro de Usuário:
 **RF01:** O sistema deve exibir a tela de cadastro para o usuário, solicitando os campos de nome, sobrenome, data de nascimento, CPF, e-mail e senha.
-<br>**RF02:** O sistema deve validar os dados de cadastro do usuário. Caso o usuário já esteja cadastrado, o sistema deve exibir uma mensagem informativa ao usuário.
+<br>**RF02:** O sistema deve validar os dados de cadastro do usuário. Caso o usuário já esteja cadastrado ou seja menor de 18 anos, o sistema deve exibir uma mensagem informativa ao usuário.
 <br>**RF03:** O sistema deve solicitar a permissão para utilizar a localização do celular do usuário.
 <br>**RF04:** O sistema deve redirecionar o usuário para a tela de perfil, recomendando baladas próximas de sua localização atual.
 <br>**RF05:** O sistema deve permitir ao usuário alterar seus dados básicos de perfil, como avatar e senha.
