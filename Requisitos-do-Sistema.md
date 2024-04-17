@@ -63,6 +63,21 @@
 <br>**RF46:** O sistema deve exibir o plano do usuário no perfil.
 <br>**RF47:** O sistema deve permitir que o usuário altere ou cancele o plano.
 
+### Cadastro de Balada:
+**RF48**: O sistema deve exibir a tela de cadastro para a balada, solicitando os campos de nome, CNPJ, e-mail e senha.
+<br>**RF49**: O sistema deve validar os dados de cadastro da balada. Caso a balada já esteja cadastrada, o sistema deve exibir uma mensagem informativa a balada.
+<br>**RF50**: O sistema deve solicitar a permissão para utilizar a localização do celular da balada.
+<br>**RF51**: O sistema deve redirecionar a balada para a tela de perfil.
+<br>**RF52**: O sistema deve permitir a balada alterar seus dados básicos de perfil, como avatar e senha.
+
+### Login de Usuário:
+**RF53**: O sistema deve exibir a tela de login para a balada.
+<br>**RF54**: O sistema deve validar os dados de login (email e senha) fornecidos pela balada.
+<br>**RF55**: O sistema deve redirecionar a balada para a tela inicial caso os dados do login estejam válidos e corretos. Caso contrário, o sistema deve informar a balada que os dados de login não estão consistentes.
+<br>**RF56**: O sistema deve permitir que a balada consiga redefinir a senha.
+<br>**RF57**: O sistema deve enviar um código de confirmação para a balada ao ser solicitado uma redefinição de senha.
+<br>**RF58**: O sistema deve validar se o código inserido é válido e, caso seja válido, permitir que a balada digite a nova senha e a confirme.
+
 # Requisitos Não Funcionais:
 
 ### Qualidade de Software:
