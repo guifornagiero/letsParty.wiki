@@ -56,6 +56,13 @@
 <br>**RF41:** O sistema deve processar o pagamento e, caso haja erro, deve informar o usuário desse erro.
 <br>**RF42:** O sistema deve, após a confirmação do pagamento bem sucedido, disponibilizar os QR Codes dos ingressos e dos combos na aba de Meus Ingressos
 
+### Adquirir/Cancelar/Alterar Plano
+**RF43:** O sistema deve apresentar os planos disponíveis para compra, exibindo preço e benefícios.
+<br>**RF44:** O sistema deve permitir que o usuário escolha apenas um plano.
+<br>**RF45:** O sistema deve permitir que o usuário realize a compra apenas se o usuário tiver um cartão de crédito cadastrado.
+<br>**RF46:** O sistema deve exibir o plano do usuário no perfil.
+<br>**RF47:** O sistema deve permitir que o usuário altere ou cancele o plano.
+
 # Requisitos Não Funcionais:
 
 ### Qualidade de Software:
