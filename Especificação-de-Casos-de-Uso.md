@@ -11,6 +11,27 @@ Fluxo Principal | 1. O cliente solicita o cancelamento do seu ingresso<br>2. O c
 Fluxo Alternativo | Não existe fluxo alternativo para cancelamento de ingresso
 Fluxo de Exceção |3e1.1. O sistema verifica que o cliente não está dentro das diretrizes para cancelamento<br>3e1.2 O sistema informa ao cliente que ele não pode realizar o cancelamento do ingresso
 
+## UC-05 - Avaliar balada/evento
+|Identificação | UC-05 - Avaliar balada/evento
+-- | --
+Função | Avaliar balada/evento
+Atores | Cliente
+Pré-condição | 1. O cliente ter um ingresso comprado para um evento<br>2.O cliente ter utilizado o QR Code do ingresso<br>3.A balada/evento ter acabado
+Pós-condição | A balada terá sua nota alterada após cálculo de média de notas
+Fluxo Principal | 4.O sistema verifica se a balada acabou<br>5.O sistema verifica se o cliente utilizou o QR Code de seu ingresso<br>6.O sistema envia uma notificação solicitando a avaliação do evento<br>7.O cliente avalia a nota da balada<br>8.O sistema calcula a nova nota da balada baseado na média de notas<br>9.O sistema informa ao cliente que a nota foi processada
+Fluxo Alternativo | 6a1.1. O cliente opta por não avaliar a balada<br>6a1.2 O sistema agradece a participação
+Fluxo de Exceção | 8e1.1 O sistema informa que a nota dada não foi processada<br>8e1.2 O sistema agradece a participação
+
+## UC-06 - Adquirir plano
+|Identificação | UC-06 - Adquirir plano
+-- | --
+Função | Adquirir plano
+Atores | Cliente
+Pré-condição | 1. O cliente deve possuir um cadastro no aplicativo<br>2. O cliente deve estar logado no aplicativo
+Pós-condição | O cliente possui acesso aos benefícios do plano
+Fluxo Principal | 3. O cliente acessa a aba de planos<br>4. O sistema verifica se o cliente possui algum plano ativo em sua conta<br>5. O cliente seleciona o plano escolhido<br>6. O cliente cadastra as informações de pagamento (cartão de crédito, CPF, data de nascimento)<br>7. O sistema processa o pagamento<br>8. O sistema ativa os benefícios na conta do usuário
+Fluxo Alternativo | 4a1.1 O sistema informa que o cliente já possui um plano ativo<br>4a1.2 O sistema exibe os planos para upgrade 
+Fluxo de Exceção | 7e1.1 O sistema verifica que os dados do cartão de crédito estão incorretos<br>7e1.2 O sistema informa que o processamento do pagamento falhou
 
 ## UC-07 - Cadastrar Conta da Balada
 |Identificação | UC-07 - Cadastrar conta da balada
