@@ -8,6 +8,8 @@ Atores | Cliente
 Pré-condição | Ter um ingresso de evento comprado
 Pós-condição | Adicionar os créditos (no valor do ingresso) na carteira de festas do cliente
 Fluxo Principal | 1. O cliente solicita o cancelamento do seu ingresso<br>2. O cliente informa o motivo do cancelamento<br>3. O sistema valida se o cliente está nas dentro das diretrizes para cancelamento<br>4. O sistema solicita a confirmação do cancelamento para o cliente<br>5. O sistema informa que o ingresso foi cancelado<br>6. O sistema adiciona o valor do ingresso na carteira de créditos do cliente (Party Wallet)
+Fluxo Alternativo | Não existe fluxo alternativo para cancelamento de ingresso
+Fluxo de Exceção |3e1.1. O sistema verifica que o cliente não está dentro das diretrizes para cancelamento<br>3e1.2 O sistema informa ao cliente que ele não pode realizar o cancelamento do ingresso
 
 
 ## UC-09 - Cadastrar Balada
