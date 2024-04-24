@@ -60,7 +60,7 @@ Identificação | UC-09 Cadastrar balada
 -- | --
 Função | Cadastrar uma festa
 Atores | Balada
-Pré-condição | Festa ainda não cadastradaBalada logada
+Pré-condição | Festa ainda não cadastrada<br>Balada logada
 Pós-condição | Armazena os dados da festa no banco de dados e disponibiliza a festa na homepage para que os clientes visualizem e comprem os ingressos
 Fluxo Principal | 1. A balada seleciona botão “Minhas Festas” na tela principal e, na tela de listagem de festas, seleciona o botão “+”<br>2. O aplicativo solicita as informações necessárias para o cadastro da festa (nome da festa, data, horário, tipos de ingresso, etc)<br>3. O aplicativo valida as informações inseridas pela balada<br>4. O aplicativo insere os dados da festa no banco de dados<br>5. O aplicativo disponibiliza a festa para os clientes na aba “Início”
 Fluxo alternativo | Não existe
