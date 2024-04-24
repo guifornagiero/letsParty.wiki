@@ -65,3 +65,14 @@ Pós-condição | Armazena os dados da festa no banco de dados e disponibiliza a
 Fluxo Principal | 1. A balada seleciona botão “Minhas Festas” na tela principal e, na tela de listagem de festas, seleciona o botão “+”<br>2. O aplicativo solicita as informações necessárias para o cadastro da festa (nome da festa, data, horário, tipos de ingresso, etc)<br>3. O aplicativo valida as informações inseridas pela balada<br>4. O aplicativo insere os dados da festa no banco de dados<br>5. O aplicativo disponibiliza a festa para os clientes na aba “Início”
 Fluxo alternativo | Não existe
 Fluxo de exceção | 3e1.1 - A balada insere dados de uma festa já cadastrada<br>3e1.2 - O aplicativo informa que a festa já está cadastrada<br>3 1.3 - Retorna para o passo 2 do Fluxo Principal<br><br>3e2.1 - A balada insere dados repetidos (tipos de ingressos iguais, etc)<br>3e2.2 - O aplicativo informa que os dados estão repetidos<br>3e2.3 - Retorna para o passo 2 do Fluxo Principal
+
+## UC-10 Cadastrar combo
+Identificação | UC-10 Cadastrar combo
+-- | --
+Função | Cadastrar um combo específico de uma festa
+Atores | Balada
+Pré-condição | Festa em processo de cadastro ou festa já cadastrada
+Pós-condição | Armazena os dados do combo no banco de dados, linkando com a festa na qual foi cadastrado e disponibiliza o combo na página da festa
+Fluxo Principal | 1. No momento do cadastro de uma festa, o aplicativo solicita os dados para cadastro dos combos específicos para esta festa<br>2. A balada insere os dados solicitados (nome do combo, itens, valor)<br>3. O aplicativo valida as informações inseridas pela balada<br>4. O aplicativo insere os dados do combo no banco de dados, linkando com a festa na qual foi cadastrado e, após a finalização do cadastro da festa, disponibiliza o combo na página da festa
+Fluxo alternativo | 1a1.1 - Após o cadastro de uma festa, a balada pode inserir combos específicos para a festa clicando na seção “Pacotes” na tela da festa<br>1a1.2 - Retorna para o passo 2 do Fluxo Principal
+Fluxo de exceção | 3e1.1 - A balada insere dados de um combo já cadastrado<br>3e1.2 - O aplicativo informa que a festa já está cadastrada<br>3e1.3 - Retorna para o passo 2 do Fluxo Principal<br><br>4e1.1 - A balada insere um combo, porém a festa não é efetivamente cadastrada (cadastro cancelado)<br>4e1.2 - O aplicativo informa que todas as informações dos combos cadastrados serão canceladas<br>4e1.3 - Retorna para o passo 1 do Fluxo Principal
