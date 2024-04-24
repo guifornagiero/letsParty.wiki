@@ -1,0 +1,12 @@
+# Especificação de Casos de Uso
+
+## UC-09 - Cadastrar Balada
+|Identificação | UC-09 Cadastrar Balada
+-- | --
+Função | Cadastrar uma balada
+Atores | Balada
+Pré-condição | Balada não estar cadastrada
+Pós-condição | Armazenar os dados da balada, concedendo acesso ao aplicativo para o usuário cadastrado
+Fluxo Principal | Balada seleciona a opção cadastrar no menu de opçõesO aplicativo solicita os dados da balada (Nome, endereço, CNPJ, e-mail, telefone e senha)A balada insere os dados solicitadosO aplicativo válida se as informações são válidas e as armazena no banco de dadosO aplicativo envia uma verificação para o endereço de e-mail cadastradoA balada acessa o e-mail cadastrado e verifica o cadastro de sua conta no aplicativoO aplicativo recebe a resposta da verificação e libera o acesso da balada ao aplicativo
+Fluxo alternativo | Não há
+Fluxo de exceção | 3e1.1 - A balada não insere todos os dados3e1.2 - O aplicativo exibe uma mensagem informando que os dados estão incompletos3e1.3 - Retorna ao passo 2 do Fluxo Principal4e1.1 - A balada insere dados já cadastrados4e1.2 - O aplicativo exibe uma mensagem informando que os dados já foram cadastrados em nome de outra balada e que, caso o cadastro não tenha sido realizado pela balada oficial, que a balada entre em contato com o sistema para maiores informações 4e1.3 - Retorna ao passo 2 do Fluxo Principal4e2.1 - A balada insere dados incorretos (Senha muito fraca, endereço de email incorreto, etc)4e2.2 - O aplicativo informa quais campos estão inválidos e solicita a correção dos dados ao usuário4e2.3 - O usuário corrige os dados apontados pelo aplicativo4e4.4 - Retorna para o passo 4 do Fluxo Principal|
