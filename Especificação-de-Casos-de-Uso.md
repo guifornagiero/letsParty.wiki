@@ -7,8 +7,7 @@ Função | Cancelar compra de ingresso
 Atores | Cliente
 Pré-condição | Ter um ingresso de evento comprado
 Pós-condição | Adicionar os créditos (no valor do ingresso) na carteira de festas do cliente
-Fluxo Principal | 1. O cliente solicita o cancelamento do seu ingresso<br>
-Fluxo Principal | 2. O cliente informa o motivo do cancelamento
+Fluxo Principal | 1. O cliente solicita o cancelamento do seu ingresso<br>2. O cliente informa o motivo do cancelamento
 3. O sistema valida se o cliente está nas dentro das diretrizes para cancelamento
 4. O sistema solicita a confirmação do cancelamento para o cliente
 5. O sistema informa que o ingresso foi cancelado
