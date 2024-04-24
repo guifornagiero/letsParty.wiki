@@ -76,3 +76,15 @@ Pós-condição | Armazena os dados do combo no banco de dados, linkando com a f
 Fluxo Principal | 1. No momento do cadastro de uma festa, o aplicativo solicita os dados para cadastro dos combos específicos para esta festa<br>2. A balada insere os dados solicitados (nome do combo, itens, valor)<br>3. O aplicativo valida as informações inseridas pela balada<br>4. O aplicativo insere os dados do combo no banco de dados, linkando com a festa na qual foi cadastrado e, após a finalização do cadastro da festa, disponibiliza o combo na página da festa
 Fluxo alternativo | 1a1.1 - Após o cadastro de uma festa, a balada pode inserir combos específicos para a festa clicando na seção “Pacotes” na tela da festa<br>1a1.2 - Retorna para o passo 2 do Fluxo Principal
 Fluxo de exceção | 3e1.1 - A balada insere dados de um combo já cadastrado<br>3e1.2 - O aplicativo informa que a festa já está cadastrada<br>3e1.3 - Retorna para o passo 2 do Fluxo Principal<br><br>4e1.1 - A balada insere um combo, porém a festa não é efetivamente cadastrada (cadastro cancelado)<br>4e1.2 - O aplicativo informa que todas as informações dos combos cadastrados serão canceladas<br>4e1.3 - Retorna para o passo 1 do Fluxo Principal
+
+## UC-11 - Cancelar balada
+
+|Identificação | UC-11 Cancelar balada
+-- | --
+Função | Cancelar uma festa cadastrada
+Atores | Balada
+Pré-condição | Festa cadastrada
+Pós-condição | Deleta a festa escolhida do banco de dados e remove a visualização da festa no aplicativo dos clientes
+Fluxo Principal | 1. A balada entra na página da festa e seleciona o botão “Cancelar” <br> 2. O aplicativo exibe uma mensagem pedindo a confirmação da exclusão <br> 3. A balada seleciona o botão “Confirmar” <br> 4. O aplicativo processa a solicitação, excluíndo a festa do banco de dados e removendo a festa da visualização dos clientes <br> 5. O aplicativo informa que a exclusão foi efetuada com sucesso <br> 6. A balada seleciona o botão “Voltar” e retorna para a tela de listagem das festas cadastradas
+Fluxo alternativo | 2e1.1 - A balada seleciona o botão “Cancelar solicitação” <br> 2e1.2 - O sistema cancela a solicitação e retorna para a tela de detalhes da festa
+Fluxo de exceção | Não existe|
