@@ -43,3 +43,14 @@ Pós-condição | Armazenar os dados da balada, concedendo acesso ao aplicativo 
 Fluxo Principal | 1. Balada seleciona a opção cadastrar no menu de opções<br>2. O aplicativo solicita os dados da balada (Nome, endereço, CNPJ, e-mail, telefone e senha)<br>3. A balada insere os dados solicitados<br>4. O aplicativo válida se as informações são válidas e as armazena no banco de dados<br>5. O aplicativo envia uma verificação para o endereço de e-mail cadastrado<br>6. A balada acessa o e-mail cadastrado e verifica o cadastro de sua conta no aplicativo<br>7. O aplicativo recebe a resposta da verificação e libera o acesso da balada ao aplicativo
 Fluxo Alternativo | Não há
 Fluxo de Exceção |3e1.1 - A balada não insere todos os dados<br>3e1.2 - O aplicativo exibe uma mensagem informando que os dados estão incompletos<br>3e1.3 - Retorna ao passo 2 do Fluxo Principal<br><br>4e1.1 - A balada insere dados já cadastrados<br>4e1.2 - O aplicativo exibe uma mensagem informando que os dados já foram cadastrados em nome de outra balada e que, caso o cadastro não tenha sido realizado pela balada oficial, que a balada entre em contato com o sistema para maiores informações <br>4e1.3 - Retorna ao passo 2 do Fluxo Principal<br><br>4e2.1 - A balada insere dados incorretos (Senha muito fraca, endereço de email incorreto, etc)<br>4e2.2 - O aplicativo informa quais campos estão inválidos e solicita a correção dos dados ao usuário<br>4e2.3 - O usuário corrige os dados apontados pelo aplicativo<br>4e4.4 - Retorna para o passo 4 do Fluxo Principal
+
+## UC-08 - Logar no Aplicativo como balada
+|Identificação | UC-08 - Logar no Aplicativo como balada
+-- | --
+Função | Permite que uma balada possa realizar o login da sua conta no aplicativo e ter acesso ao app
+Atores | Balada
+Pré-condição | Balada não estar logada
+Pós-condição | Armazenar os dados da balada, concedendo acesso ao aplicativo para o usuário logado
+Fluxo Principal |1. Balada seleciona a opção login no menu de opções<br>2. O aplicativo solicita os dados da balada (CNPJ e senha)<br>3. A balada insere os dados solicitados<br>4. O aplicativo válida se as informações são válidas e as verifica<br>5. O aplicativo libera o acesso da balada ao aplicativo
+Fluxo Alternativo | Não há
+Fluxo de Exceção |3e1.1 - A balada não insere todos os dados<br>3e1.2 - O aplicativo exibe uma mensagem informando que os dados estão incompletos<br><br>3e1.3 - Retorna ao passo 2 do Fluxo Principal<br>4e1.1 - A balada insere dados incorretos (Senha errada, endereço de email incorreto, etc)<br>4e1.2 - O aplicativo informa quais campos estão inválidos e solicita a correção dos dados ao usuário<br>4e1.3 - O usuário corrige os dados apontados pelo aplicativo<br>4e4.4 - Retorna para o passo 4 do Fluxo Principal
