@@ -54,3 +54,14 @@ Pós-condição | Armazenar os dados da balada, concedendo acesso ao aplicativo 
 Fluxo Principal |1. Balada seleciona a opção login no menu de opções<br>2. O aplicativo solicita os dados da balada (CNPJ e senha)<br>3. A balada insere os dados solicitados<br>4. O aplicativo válida se as informações são válidas e as verifica<br>5. O aplicativo libera o acesso da balada ao aplicativo
 Fluxo Alternativo | Não há
 Fluxo de Exceção |3e1.1 - A balada não insere todos os dados<br>3e1.2 - O aplicativo exibe uma mensagem informando que os dados estão incompletos<br><br>3e1.3 - Retorna ao passo 2 do Fluxo Principal<br>4e1.1 - A balada insere dados incorretos (Senha errada, endereço de email incorreto, etc)<br>4e1.2 - O aplicativo informa quais campos estão inválidos e solicita a correção dos dados ao usuário<br>4e1.3 - O usuário corrige os dados apontados pelo aplicativo<br>4e4.4 - Retorna para o passo 4 do Fluxo Principal
+
+## UC-09 - Cadastrar balada
+Identificação | UC-09 Cadastrar balada
+-- | --
+Função | Cadastrar uma festa
+Atores | Balada
+Pré-condição | Festa ainda não cadastradaBalada logada
+Pós-condição | Armazena os dados da festa no banco de dados e disponibiliza a festa na homepage para que os clientes visualizem e comprem os ingressos
+Fluxo Principal | 1. A balada seleciona botão “Minhas Festas” na tela principal e, na tela de listagem de festas, seleciona o botão “+”<br>2. O aplicativo solicita as informações necessárias para o cadastro da festa (nome da festa, data, horário, tipos de ingresso, etc)<br>3. O aplicativo valida as informações inseridas pela balada<br>4. O aplicativo insere os dados da festa no banco de dados<br>5. O aplicativo disponibiliza a festa para os clientes na aba “Início”
+Fluxo alternativo | Não existe
+Fluxo de exceção | 3e1.1 - A balada insere dados de uma festa já cadastrada<br>3e1.2 - O aplicativo informa que a festa já está cadastrada<br>3 1.3 - Retorna para o passo 2 do Fluxo Principal<br><br>3e2.1 - A balada insere dados repetidos (tipos de ingressos iguais, etc)<br>3e2.2 - O aplicativo informa que os dados estão repetidos<br>3e2.3 - Retorna para o passo 2 do Fluxo Principal
