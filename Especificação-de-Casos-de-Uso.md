@@ -19,19 +19,19 @@ Fluxo de Exceção |3e1.1. O sistema verifica que o cliente não está dentro da
 | Atores            | Balada                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | Pré-condição      | Balada não estar cadastrada                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | Pós-condição      | Armazenar os dados da balada, concedendo acesso ao aplicativo para o usuário cadastrado                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| Fluxo Principal   | 1\. Balada seleciona a opção cadastrar no menu de opções
+| Fluxo Principal   | 1\. Balada seleciona a opção cadastrar no menu de opções<br>
 
-2\. O aplicativo solicita os dados da balada (Nome, endereço, CNPJ, e-mail, telefone e senha)
+2\. O aplicativo solicita os dados da balada (Nome, endereço, CNPJ, e-mail, telefone e senha)<br>
 
-3\. A balada insere os dados solicitados
+3\. A balada insere os dados solicitados<br>
 
-4\. O aplicativo válida se as informações são válidas e as armazena no banco de dados
+4\. O aplicativo válida se as informações são válidas e as armazena no banco de dados<br>
 
-4\. O aplicativo envia uma verificação para o endereço de e-mail cadastrado
+4\. O aplicativo envia uma verificação para o endereço de e-mail cadastrado<br>
 
-5\. A balada acessa o e-mail cadastrado e verifica o cadastro de sua conta no aplicativo
+5\. A balada acessa o e-mail cadastrado e verifica o cadastro de sua conta no aplicativo<br>
 
-6\. O aplicativo recebe a resposta da verificação e libera o acesso da balada ao aplicativo                                                                                                                                                                                                                                                                                                          |
+6\. O aplicativo recebe a resposta da verificação e libera o acesso da balada ao aplicativo<br>                                                                                                                                                                                                                                                                                                          |
 | Fluxo alternativo | Não há                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | Fluxo de exceção  | 3e1.1 - A balada não insere todos os dados
 
