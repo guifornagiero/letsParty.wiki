@@ -11,7 +11,7 @@ Fluxo principal | 1. O Cliente solicita o cadastro no aplicativo<br> 2. O Sistem
 Fluxo alternativo | 1a1.1 Cliente escolhe a opção de se cadastrar utilizando conta do Google, Facebook ou Apple<br>1a1.2 O sistema apresenta uma tela do serviço escolhido, para que o cliente escolha a sua conta<br>1a1.3 O sistema cadastra os dados do usuário e o cliente é redirecionado para a tela inicial
 Fluxo de exceção | 3e1.1 O cliente não preenche todos os dados obrigatórios.<br>3e1.2 O sistema informa que os dados estão incorretamente preenchidos<br>3e1.3 Retorna ao passo 2 do Fluxo Principal<br>4e1.1. O cliente preenche os dados incorretamente<br>4e1.2  O sistema informa que os dados são inválidos<br>4e1.3. O Cliente corrige os dados<br>4e1.4. Retorna ao passo 4 do Fluxo Principal<br>4e2.1 O cliente insere dados já cadastrados<br>4e1.2 - O aplicativo exibe uma mensagem informando que o CPF informado já está cadastrado em outra conta e caso o cadastro não tenha sido realizado pelo cliente, entrar em contato para fazer uma reclamação<br>4e1.3 Retorna ao passo 2 do Fluxo Principal
 
-## UC-02 - Cadastrar conta do cliente
+## UC-02 - Logar no aplicativo como cliente
 Identificação | UC02 - Logar no aplicativo como cliente
 -- | --
 Função | Conceder acesso a conta do cliente
@@ -20,6 +20,20 @@ Pós-condição | Disponibilizar a funcionalidade de compra de ingressos e aquis
 Fluxo principal | 1. O cliente acessa a página de login<br> 2. O Sistema requisita os dados do cliente<br> 3. O cliente informa o nome de usuário e senha<br> 4. O sistema verifica as informações fornecidas, concede acesso a conta e redireciona para a página principal
 Fluxo alternativo | 1a1.1 Cliente escolhe a opção de logar utilizando conta do Google, Facebook ou Apple<br>1a1.2 O sistema apresenta uma tela do serviço escolhido, para que o cliente escolha a sua conta<br>1a1.3 O sistema concedo acesso a conta e redireciona para a página principal
 Fluxo de exceção | 4e1.1 O sistema informa que o email ou senha está incorreto<br>4e1.2 O cliente corrige os dados4e1.3 Retorna ao passo 4 do Fluxo Principal
+
+## UC-03 - Comprar ingresso
+Identificação | UC03 - Comprar ingresso
+-- | --
+Função | Comprar ingresso para uma festa
+Pré-condição | Estar logado
+Pós-condição | Disponibilizar o ingresso para o cliente na aba Perfil > Meus ingressos
+Fluxo principal | 1. O cliente seleciona a página de uma festa<br> 2. O sistema exibe os ingressos disponíveis<br> 3. O cliente seleciona o tipo e quantidade de ingressos<br> 4. O cliente prossegue para a página de combos<br> 5. O sistema exibe os combos disponíveis<br> 6. O cliente opcionalmente seleciona os combos assim como a quantidade<br> 7. O sistema mostra o preço final do pedido<br> 8. O cliente confirma a compra<br> 9. O sistema solicita informações para o pagamento (Número do cartão, Validade, CVV, Titular)<br> 10. O cliente insere os dados solicitados<br> 11. O sistema valida o pagamento<br> 12. exibe uma mensagem que a compra foi bem sucedida e disponibiliza o ingresso para o cliente
+Fluxo alternativo | Não há
+Fluxo de exceção | 11e1.1 O sistema avisa ao usuário que não foi possível concluir a compra11e1.1 O sistema retorna para a etapa 9 do Fluxo Principal11e.1.2 O cliente corrige os dados do cartão
+
+</div></b><!--EndFragment-->
+</body>
+</html>
 
 ## UC-04 - Cancelar compra de ingresso
 |Identificação | UC-04 - Cancelar compra de ingresso
