@@ -1,5 +1,16 @@
 # Especificação de Casos de Uso
 
+## UC-01 - Cadastrar conta do cliente
+
+Identificação | UC01 - Cadastrar conta do cliente
+-- | --
+Função | Possibilitar que o cliente se cadastre no aplicativo
+Pré-condição | Não possuir um cadastro e ser maior de idade
+Pós-condição | Disponibilizar a funcionalidade de compra de ingressos e aquisição de planos
+Fluxo principal | 1. O Cliente solicita o cadastro no aplicativo<br> 2. O Sistema requisita os dados do cliente<br> 3. O Cliente fornece os dados solicitados no formulário (nome, CPF, senha e email ou telefone)<br> 4. O sistema valida os dados do usuário<br> 5. O sistema envia um código de confirmação para o usuário<br> 6. O Cliente insere o código recebido<br> 7. O sistema verifica a autorizaçãoO sistema armazena os dados da conta e o cliente é redirecionado para a tela inicial
+Fluxo alternativo | 1a1.1 Cliente escolhe a opção de se cadastrar utilizando conta do Google, Facebook ou Apple<br>1a1.2 O sistema apresenta uma tela do serviço escolhido, para que o cliente escolha a sua conta<br>1a1.3 O sistema cadastra os dados do usuário e o cliente é redirecionado para a tela inicial
+Fluxo de exceção | 3e1.1 O cliente não preenche todos os dados obrigatórios.<br>3e1.2 O sistema informa que os dados estão incorretamente preenchidos<br>3e1.3 Retorna ao passo 2 do Fluxo Principal<br>4e1.1. O cliente preenche os dados incorretamente<br>4e1.2  O sistema informa que os dados são inválidos<br>4e1.3. O Cliente corrige os dados<br>4e1.4. Retorna ao passo 4 do Fluxo Principal<br>4e2.1 O cliente insere dados já cadastrados<br>4e1.2 - O aplicativo exibe uma mensagem informando que o CPF informado já está cadastrado em outra conta e caso o cadastro não tenha sido realizado pelo cliente, entrar em contato para fazer uma reclamação<br>4e1.3 Retorna ao passo 2 do Fluxo Principal
+
 ## UC-04 - Cancelar compra de ingresso
 |Identificação | UC-04 - Cancelar compra de ingresso
 -- | --
