@@ -31,10 +31,6 @@ Fluxo principal | 1. O cliente seleciona a página de uma festa<br> 2. O sistema
 Fluxo alternativo | Não há
 Fluxo de exceção | 11e1.1 O sistema avisa ao usuário que não foi possível concluir a compra11e1.1 O sistema retorna para a etapa 9 do Fluxo Principal11e.1.2 O cliente corrige os dados do cartão
 
-</div></b><!--EndFragment-->
-</body>
-</html>
-
 ## UC-04 - Cancelar compra de ingresso
 |Identificação | UC-04 - Cancelar compra de ingresso
 -- | --
