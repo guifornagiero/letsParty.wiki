@@ -1,0 +1,1 @@
+![ModelosDeDominio drawio](https://github.com/guifornagiero/letsParty/assets/89363771/26d576a9-05e1-458b-96f5-a6d50a3189b8)
